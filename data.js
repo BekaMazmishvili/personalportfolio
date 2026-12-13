@@ -195,7 +195,7 @@ window.DATA = {
     {
       title: "Car Rental",
       image: "car-rental",
-      href: "https://bekamazmishvili.github.io/personalportfolio/car-rental/main.html",
+      href: "https://bekamazmishvili.github.io/personalportfolio/car-rental/index.html",
       category: "Websites",
       tags: ["HTML", "CSS", "JS"]
     },
