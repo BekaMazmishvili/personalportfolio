@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beka Mazmishvili — Web Developer &amp; IT Support</title>
+  <meta name="description" content="Junior web developer from Tbilisi. HTML, CSS, JavaScript projects and IT support experience.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <ul class="links">
+        <li><a href="main.html#main" data-s="main" data-t="main" class="active">main</a></li>
+        <li><a href="main.html#about" data-s="about" data-t="about" class="">about</a></li>
+        <li><a href="main.html#skills" data-s="skills" data-t="skills" class="">skills</a></li>
+        <li><a href="main.html#projects" data-s="projects" data-t="projects" class="">projects</a></li>
+        <li><a href="contact.html" data-s="contact" data-t="contact" class="">Contact</a></li>
+      </ul>
+
+      <div class="lang">
+        <span>🌐</span>
+        <button data-l="en">EN</button>
+        <button data-l="ka">KA</button>
+        <button data-l="ru">RU</button>
+      </div>
+
+      <button class="burger" aria-label="Menu">☰</button>
+    </nav>
+
+    <div class="mobile">
+      <ul class="links">
+        <li><a href="main.html#main" data-s="main" data-t="main" class="active">main</a></li>
+        <li><a href="main.html#about" data-s="about" data-t="about" class="">about</a></li>
+        <li><a href="main.html#skills" data-s="skills" data-t="skills" class="">skills</a></li>
+        <li><a href="main.html#projects" data-s="projects" data-t="projects" class="">projects</a></li>
+        <li><a href="contact.html" data-s="contact" data-t="contact" class="">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="main" class="hero">
+      <div class="wrap">
+        <div>
+          <span class="pill">
+            <span class="dot"></span>
+            <span data-t="openRoles"></span>
+          </span>
+
+          <h1>
+            <span data-t="heroTitleA"></span><br>
+            <span class="red" data-t="heroTitleB"></span>.
+          </h1>
+
+          <p class="lead" data-t="heroDescription"></p>
+
+          <div class="btns">
+            <a class="btn primary" href="#projects"><span data-t="viewProjects"></span> ↗</a>
+            <a class="btn" href="contact.html" data-t="getInTouch"></a>
+          </div>
+        </div>
+
+        <div class="photo">
+          <img src="images/profile.png" alt="Beka Mazmishvili" width="776" height="1044">
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <p class="eyebrow" data-t="about"></p>
+          <h2 data-t="aboutTitle"></h2>
+
+          <div class="stats">
+            <div class="card"><b>BSc</b><span data-t="statDegree"></span></div>
+            <div class="card"><b>22+</b><span data-t="statProjects"></span></div>
+            <div class="card"><b>IT</b><span data-t="statSupport"></span></div>
+            <div class="card"><b>TBS</b><span data-t="statLocation"></span></div>
+          </div>
+        </div>
+
+        <div class="text">
+          <p data-t="aboutP1"></p>
+          <p data-t="aboutP2"></p>
+          <p data-t="aboutP3"></p>
+          <p data-t="aboutP4"></p>
+          <p data-t="aboutP5"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <p class="eyebrow" data-t="skills"></p>
+        <h2 data-t="skillsTitle"></h2>
+
+        <div class="grid" id="skillsGrid"></div>
+
+        <h3 style="margin-top:64px;font-size:24px" data-t="languagesTitle"></h3>
+        <div class="grid" id="langGrid" style="margin-top:24px"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="phead">
+          <div>
+            <p class="eyebrow" data-t="projects"></p>
+            <h2 data-t="projectsTitle"></h2>
+          </div>
+
+          <div class="filters" id="filters"></div>
+        </div>
+
+        <div class="grid" id="projGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Beka Mazmishvili</span>
+      <a class="btn primary" href="contact.html" data-t="contactMe">Contact me</a>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

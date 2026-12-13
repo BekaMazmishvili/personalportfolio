@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Beka Mazmishvili</title>
+  <meta name="description" content="Junior web developer from Tbilisi. HTML, CSS, JavaScript projects and IT support experience.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <ul class="links">
+        <li><a href="main.html#main" data-s="main" data-t="main">main</a></li>
+        <li><a href="main.html#about" data-s="about" data-t="about">about</a></li>
+        <li><a href="main.html#skills" data-s="skills" data-t="skills">skills</a></li>
+        <li><a href="main.html#projects" data-s="projects" data-t="projects">projects</a></li>
+        <li><a href="contact.html" data-s="contact" data-t="contact" class="active">Contact</a></li>
+      </ul>
+
+      <div class="lang">
+        <span>🌐</span>
+        <button data-l="en">EN</button>
+        <button data-l="ka">KA</button>
+        <button data-l="ru">RU</button>
+      </div>
+
+      <button class="burger" aria-label="Menu">☰</button>
+    </nav>
+
+    <div class="mobile">
+      <ul class="links">
+        <li><a href="main.html#main" data-s="main" data-t="main">main</a></li>
+        <li><a href="main.html#about" data-s="about" data-t="about">about</a></li>
+        <li><a href="main.html#skills" data-s="skills" data-t="skills">skills</a></li>
+        <li><a href="main.html#projects" data-s="projects" data-t="projects">projects</a></li>
+        <li><a href="contact.html" data-s="contact" data-t="contact" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-top:140px">
+      <div class="wrap" style="display:block">
+        <p class="eyebrow" data-t="contact"></p>
+        <h1 data-t="contactTitle" style="margin-top:12px;font-size:clamp(36px,6vw,60px)"></h1>
+        <p class="lead" data-t="contactIntro"></p>
+
+        <div class="contact">
+          <form id="contactForm" class="card">
+            <input type="checkbox" name="botcheck" style="display:none">
+
+            <div class="two">
+              <label>
+                <span data-t="name"></span>
+                <input name="name" required maxlength="100" data-tp="yourName">
+              </label>
+
+              <label>
+                <span data-t="email"></span>
+                <input name="email" type="email" required maxlength="255" placeholder="you@example.com">
+              </label>
+            </div>
+
+            <label>
+              <span><span data-t="phone"></span> <span class="muted" data-t="optional"></span></span>
+              <input name="phone" type="tel" maxlength="30" placeholder="+995 5XX XX XX XX">
+            </label>
+
+            <label>
+              <span data-t="message"></span>
+              <textarea name="message" required maxlength="2000" rows="6" data-tp="messagePlaceholder"></textarea>
+            </label>
+
+            <div>
+              <button class="btn primary" type="submit" data-t="sendMessage"></button>
+            </div>
+
+            <p id="status" role="status"></p>
+          </form>
+
+          <div class="info">
+            <a class="card" href="mailto:bekamazmishvili@gmail.com">✉️ bekamazmishvili@gmail.com</a>
+
+            <div class="card">
+              📞
+              <a href="tel:+995551913303">+995 551 91 33 03</a>
+              <a href="tel:+995557535611">+995 557 53 56 11</a>
+            </div>
+
+            <a class="card" href="https://www.linkedin.com/in/beka-mazmishvili-45340122b" target="_blank" rel="noopener noreferrer">
+              in <span data-t="linkedinProfile"></span> ↗
+            </a>
+
+            <div class="card">📍 Tbilisi, Georgia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Beka Mazmishvili</span>
+      <a class="btn primary" href="contact.html" data-t="contactMe">Contact me</a>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
