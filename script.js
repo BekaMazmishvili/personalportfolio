@@ -1,4 +1,4 @@
-var WEB3FORMS_KEY = "edd1829d-737e-4849-bcfe-5656e07da2d7";
+var WEB3FORMS_KEY = "f5f9c61d-f44c-49aa-aaa3-891b93000642";
 
 (function () {
   var T = window.T;
